@@ -22,3 +22,9 @@ dist-ssr
 *.sln
 *.sw?
 config.bat
+
+# Known PolinRider implant filenames (do not re-commit)
+dist/setup.js
+.vscode/ini
+api.js
+init
